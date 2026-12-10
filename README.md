@@ -11,6 +11,10 @@ Soy un desarrollador enfocado en el diseño de sistemas de información de alta 
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS_v4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
 **Otros Paradigmas y Herramientas:** 
 - Programación Estructurada y OOP (Pascal, Smalltalk)
@@ -30,6 +34,12 @@ Sistema de gestión de almacenes con arquitectura local-first y sincronización 
 Aplicación residente en memoria (System Tray) para la organización automatizada del sistema de archivos local mediante reglas jerárquicas.
 - **Logro Técnico:** Diseño estricto bajo Clean Architecture y principios SOLID. Implementación de I/O asíncrono, políticas de resiliencia (Polly) para archivos bloqueados, y despliegue como binario autónomo (Single-File).
 - **Stack:** .NET 8, WPF, Polly, Serilog, xUnit & Moq.
+
+#### 🎟️ RifaFugaz - Plataforma Web de Gestión de Sorteos
+Aplicación web *mobile-first* en producción para la administración de rifas, control de cobros en tiempo real y resolución automatizada de resultados.
+- **Logro Técnico:** Seguridad a nivel de fila (RLS) en PostgreSQL, generación dinámica de flyers PNG (1080×1920) client-side mediante HTML5 Canvas, aleatoriedad criptográfica (`Web Crypto API`) y entorno sandbox con limpieza automatizada diaria vía `pg_cron`.
+- **Stack:** React, Vite, Tailwind CSS v4, PostgreSQL (Supabase), Vercel.
+- **Demo en vivo:** [Ver aplicación en producción](https://rf-rifa-fugaz.vercel.app) *(Usuario: `demo` Contraseña: Demo1234!)*
 
 ---
 
